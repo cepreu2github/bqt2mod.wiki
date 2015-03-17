@@ -8,7 +8,7 @@
 
 [Библия для Android](Библия-для-Android)
 
-[Библия-для-iPhone](Библия-для-iPhone)Библия для iPhone
+[Библия-для-iPhone](Библия-для-iPhone)
 
 Библия для Windows
 
